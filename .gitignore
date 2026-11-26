@@ -1,0 +1,9 @@
+# Python bytecode and cache directories
+__pycache__/
+*.py[cod]
+
+# Local match footage and generated highlights
+*.mp4
+
+# Temporary audio extracted during processing
+temp_audio_module.wav
