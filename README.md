@@ -48,18 +48,5 @@ TensorFlow and EasyOCR may need additional platform-specific setup for GPU accel
 
 The first EasyOCR run may download its language model. The match video and generated highlight video are local inputs/outputs and are not included in this repository.
 
-## Push this project to GitHub
 
-Create an empty repository on GitHub (do not initialize it with a README, license, or `.gitignore`), then run these commands from this project directory in PowerShell. Replace the URL with the HTTPS or SSH URL for your repository:
 
-```powershell
-git init
-git add .
-git status
-git commit -m "Initial project upload"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-Before committing, check `git status`: Python cache files and local `.mp4` video files are ignored. The model file is about 11 MB, below GitHub's 100 MB per-file limit. If a cache was already staged before adding the ignore rules, unstage it with `git rm -r --cached modules/__pycache__` before committing.
